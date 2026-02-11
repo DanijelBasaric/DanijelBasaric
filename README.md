@@ -19,7 +19,14 @@ Spajam višegodišnje iskustvo u **transportnoj logistici** sa modernim **Fronte
   - Povezivanje React frontenda sa **Supabase** bazom u realnom vremenu.
   - Implementacija kompleksnih filtera i pretrage za logističke rute.
 
+### 🛡️ Backend & Data Management
+Uspešno sam prebacio logističke podatke iz Excel-a u **Supabase (PostgreSQL)**:
+- **Relaciona struktura:** Povezani podaci o vozačima, vučnim i priključnim vozilima (Foreign Keys).
+- **Integritet:** Implementirani Primary Keys za precizno upravljanje flotom od 60+ jedinica.
+- **RLS Policies:** Podešena bezbednosna pravila za pristup podacima.
+
 ---
+
 
 ### 📊 GitHub Stats:
 ![Danijel's GitHub stats](https://github-readme-stats.vercel.app/api?username=DanijelBasaric&show_icons=true&theme=radical&hide_border=true)
